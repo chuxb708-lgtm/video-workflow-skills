@@ -1,0 +1,17 @@
+SKILL.md
+manifest.txt
+agents/openai.yaml
+references/01_资产与一致性.md
+references/02_四项判断.md
+references/03_动作与表演.md
+references/04_运镜与空间.md
+references/05_摄影色彩.md
+references/05A_十台电影摄影机与视觉风格.md
+references/06_Prompt编译.md
+references/07_复核与纠错.md
+references/08_导演风格参考.md
+references/09_案例_Z4女骑士12秒.md
+templates/项目需求卡.md
+templates/修改卡.md
+
+references/04A_十种摄影机机位与角度.md

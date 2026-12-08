@@ -1,0 +1,8 @@
+# Optional adapter metadata for OpenAI-oriented environments.
+# Core behavior is defined in ../SKILL.md.
+name: ayu-cinematic-auto-visual
+version: "CV1.0"
+language: zh-CN
+display_name: "阿宇电影感汽车视觉"
+description: "汽车电影感影像导演工作流：从项目卡、资产、动作、镜头与运镜，到可执行 Prompt 与复核返工。"
+entrypoint: "../SKILL.md"
