@@ -1,0 +1,6 @@
+name: awesome-opus5-5-videos
+version: "1.0.0"
+language: zh-CN
+display_name: "Opus 5.5 爆款代码视频工作流（703 Prompts）"
+description: "基于 703 条全网爆款程序化视频（Canvas / SVG / Three.js / GLSL Shader / GSAP）范式库，生成高帧率动态图形、产品解说、3D 场景与交互短片代码。"
+entrypoint: "../SKILL.md"
